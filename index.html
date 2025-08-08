@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Light & Dark Mode</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="lightMode" class="container light">
+        <header>
+            <h1>LOGO</h1>
+            <div class="header-content">
+                <nav>
+                    <a href="#">Home</a>
+                    <a href="#">About us</a>
+                    <a href="#">Portfolio</a>
+                </nav>
+                <div class="mode-buttons">
+                    <button onclick="showLightMode()">LightMode</button>
+                    <button onclick="showDarkMode()">DarkMode</button>
+                </div>
+            </div>
+        </header>
+        <div class="content">
+            <div class="text">
+                <h2>Work that we produce<br>for our clients</h2>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+                    industry's standard.</p>
+                <button class="cta">Get more details</button>
+            </div>
+            <div class="image">
+                <img src="./Rectangle.png" alt="Cyberpunk Image">
+            </div>
+        </div>
+    </section>
+
+    <section id="darkMode" class="container dark hidden">
+        <header>
+            <h1>LOGO</h1>
+            <div class="header-content">
+                <nav>
+                    <a href="#">Home</a>
+                    <a href="#">About us</a>
+                    <a href="#">Portfolio</a>
+                </nav>
+                <div class="mode-buttons2">
+                    <button onclick="showLightMode()">LightMode</button>
+                    <button onclick="showDarkMode()">DarkMode</button>
+                </div>
+            </div>
+        </header>
+        <div class="content">
+            <div class="text">
+                <h2>Work that we produce<br>for our clients</h2>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+                    industry's standard.</p>
+                <button class="cta">Get more details</button>
+            </div>
+            <div class="image">
+                <img src="./Rectangle.png" alt="Cyberpunk Image">
+            </div>
+        </div>
+    </section>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
